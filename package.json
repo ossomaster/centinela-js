@@ -1,0 +1,43 @@
+{
+  "name": "@ossomaster/centinela",
+  "version": "1.0.0",
+  "description": "Reporta los errores de un backend NestJS o Express a Centinela.",
+  "keywords": ["nestjs", "express", "errores", "monitoreo"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ossomaster/centinela-js.git"
+  },
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./inicio": {
+      "types": "./inicio.d.ts",
+      "default": "./inicio.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "centinela": "dist/probar.js"
+  },
+  "files": ["dist", "inicio.js", "inicio.d.ts"],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3"
+  }
+}
